@@ -1,4 +1,4 @@
-openai.api_key = 'YOUR_OPENAI_API_KEY'
+openai.api_key = st.secrets['openai_key']
 
 st.title('AI Health Coach')
 
